@@ -7,8 +7,5 @@ public class practice8 {
         String number=(number%2==0)?"even":"odd";
         System.out.println(number);
         sc.close();
-
-
-    }
-    
+    }  
 }
