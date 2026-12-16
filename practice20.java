@@ -15,7 +15,7 @@ public class practice20 {
                 count++;
                 temp=temp/10;
                }while (temp!=0);
-               temp=n;   
+               temp=n;
             while (temp!=0){
                 int digit = temp%10;
                 sum=sum+(int)Math.pow(digit,count);
@@ -29,5 +29,4 @@ public class practice20 {
         }
         sc.close();
     }
-    
 }

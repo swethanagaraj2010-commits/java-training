@@ -14,5 +14,4 @@ public class practice22 {
             System.out.println(b[i]);
         }
     }
-    
 }

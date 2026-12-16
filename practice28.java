@@ -21,5 +21,4 @@ public class practice28 {
             System.out.println();
         }
     }
-    
 }
